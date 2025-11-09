@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Keynote and other source files
+*.key
+*.key.zip
+
+# Backup folders
+pico_backup/
+backup/
+*_backup/
+
+# Temporary files
+*~
+*.dxf~
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# MicroPython specific
+.micropy/
+.micropython/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.code-workspace
+
+# Environment
+.env
+venv/
+env/
+
